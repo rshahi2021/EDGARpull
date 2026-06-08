@@ -1,0 +1,23 @@
+# Data + caches (can be large; should not live in git)
+/data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editors
+.DS_Store
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assetData xmlns="http://www.sec.gov/edgar/document/absee/cmbs/assetdata">
+  <assets>
+    <asset>
+      <assetTypeNumber>CMBS</assetTypeNumber>
+      <assetNumber>0001</assetNumber>
+      <reportingPeriodBeginningDate>01-01-2024</reportingPeriodBeginningDate>
+      <reportingPeriodEndDate>01-31-2024</reportingPeriodEndDate>
+      <originatorName>Big Bank</originatorName>
+      <originationDate>06-15-2019</originationDate>
+      <originalLoanAmount>50000000.00</originalLoanAmount>
+      <originalTermLoanNumber>120</originalTermLoanNumber>
+      <maturityDate>07-01-2029</maturityDate>
+      <originalInterestRatePercentage>4.250</originalInterestRatePercentage>
+      <reportPeriodEndScheduledLoanBalanceAmount>48250000.00</reportPeriodEndScheduledLoanBalanceAmount>
+      <reportPeriodInterestRatePercentage>4.250</reportPeriodInterestRatePercentage>
+      <paymentStatusLoanCode>0</paymentStatusLoanCode>
+      <numberProperties>2</numberProperties>
+      <interestOnlyIndicator>false</interestOnlyIndicator>
+      <balloonIndicator>true</balloonIndicator>
+      <property>
+        <propertyName>Downtown Tower</propertyName>
+        <propertyAddress>100 Main St</propertyAddress>
+        <propertyCity>new york</propertyCity>
+        <propertyState>New York</propertyState>
+        <propertyZip>10001-1234</propertyZip>
+        <propertyCounty>new york</propertyCounty>
+        <propertyTypeCode>OF</propertyTypeCode>
+        <netRentableSquareFeetNumber>250000</netRentableSquareFeetNumber>
+        <yearBuiltNumber>1998</yearBuiltNumber>
+        <valuationSecuritizationAmount>75000000</valuationSecuritizationAmount>
+        <mostRecentValuationAmount>80000000</mostRecentValuationAmount>
+        <physicalOccupancySecuritizationPercentage>95.0</physicalOccupancySecuritizationPercentage>
+        <mostRecentPhysicalOccupancyPercentage>93.5</mostRecentPhysicalOccupancyPercentage>
+        <netOperatingIncomeSecuritizationAmount>5500000</netOperatingIncomeSecuritizationAmount>
+        <mostRecentNetOperatingIncomeAmount>5300000</mostRecentNetOperatingIncomeAmount>
+        <mostRecentDebtServiceCoverageNetCashFlowPercentage>1.85</mostRecentDebtServiceCoverageNetCashFlowPercentage>
+        <allocatedPercentageOfPrincipalBalance>60.0</allocatedPercentageOfPrincipalBalance>
+      </property>
+      <property>
+        <propertyName>Suburban Plaza</propertyName>
+        <propertyAddress>200 Market Ave</propertyAddress>
+        <propertyCity>  los angeles </propertyCity>
+        <propertyState>ca</propertyState>
+        <propertyZip>90001</propertyZip>
+        <propertyCounty>los angeles</propertyCounty>
+        <propertyTypeCode>RT</propertyTypeCode>
+        <netRentableSquareFeetNumber>120000</netRentableSquareFeetNumber>
+        <yearBuiltNumber>2005</yearBuiltNumber>
+        <valuationSecuritizationAmount>30000000</valuationSecuritizationAmount>
+        <mostRecentValuationAmount>28000000</mostRecentValuationAmount>
+        <physicalOccupancySecuritizationPercentage>88.0</physicalOccupancySecuritizationPercentage>
+        <mostRecentPhysicalOccupancyPercentage>999</mostRecentPhysicalOccupancyPercentage>
+        <netOperatingIncomeSecuritizationAmount>2200000</netOperatingIncomeSecuritizationAmount>
+        <mostRecentNetOperatingIncomeAmount>2100000</mostRecentNetOperatingIncomeAmount>
+        <mostRecentDebtServiceCoverageNetCashFlowPercentage>1.45</mostRecentDebtServiceCoverageNetCashFlowPercentage>
+        <allocatedPercentageOfPrincipalBalance>40.0</allocatedPercentageOfPrincipalBalance>
+      </property>
+    </asset>
+    <asset>
+      <assetTypeNumber>CMBS</assetTypeNumber>
+      <assetNumber>0002</assetNumber>
+      <reportingPeriodBeginningDate>01-01-2024</reportingPeriodBeginningDate>
+      <reportingPeriodEndDate>01-31-2024</reportingPeriodEndDate>
+      <originatorName>Big Bank</originatorName>
+      <originationDate>03-01-2020</originationDate>
+      <originalLoanAmount>15000000</originalLoanAmount>
+      <maturityDate>04-01-2030</maturityDate>
+      <originalInterestRatePercentage>3.800</originalInterestRatePercentage>
+      <reportPeriodEndScheduledLoanBalanceAmount>14500000</reportPeriodEndScheduledLoanBalanceAmount>
+      <reportPeriodInterestRatePercentage>3.800</reportPeriodInterestRatePercentage>
+      <paymentStatusLoanCode>2</paymentStatusLoanCode>
+      <numberProperties>1</numberProperties>
+      <interestOnlyIndicator>true</interestOnlyIndicator>
+      <property>
+        <propertyName>Lakeside Apartments</propertyName>
+        <propertyAddress>50 Lake Dr</propertyAddress>
+        <propertyCity>chicago</propertyCity>
+        <propertyState>IL</propertyState>
+        <propertyZip>60601</propertyZip>
+        <propertyCounty>cook</propertyCounty>
+        <propertyTypeCode>MF</propertyTypeCode>
+        <netRentableSquareFeetNumber>-100</netRentableSquareFeetNumber>
+        <unitsBedsRoomsNumber>180</unitsBedsRoomsNumber>
+        <yearBuiltNumber>12</yearBuiltNumber>
+        <valuationSecuritizationAmount>22000000</valuationSecuritizationAmount>
+        <mostRecentValuationAmount>21000000</mostRecentValuationAmount>
+        <physicalOccupancySecuritizationPercentage>97.0</physicalOccupancySecuritizationPercentage>
+        <mostRecentPhysicalOccupancyPercentage>96.0</mostRecentPhysicalOccupancyPercentage>
+        <netOperatingIncomeSecuritizationAmount>1800000</netOperatingIncomeSecuritizationAmount>
+        <mostRecentNetOperatingIncomeAmount>1750000</mostRecentNetOperatingIncomeAmount>
+        <mostRecentDebtServiceCoverageNetCashFlowPercentage>1.30</mostRecentDebtServiceCoverageNetCashFlowPercentage>
+      </property>
+    </asset>
+  </assets>
+</assetData>

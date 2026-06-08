@@ -1,0 +1,4 @@
+# Runtime dependencies for EDGARpull
+# Intentionally minimal: XML parsing uses the Python standard library.
+requests>=2.28
+duckdb>=1.0
